@@ -11,4 +11,12 @@ Note that each `logic node tree` can have only one `Group Input Node` and one `G
 Once the group inputs and/ or outputs are added, they may be connected with more logic nodes for functionality. To use this `node group` in other `logic node trees`, add a `Call Node Group` node in the other tree and select the node tree to be used as a group.
 
 ## Examples
-
+### Example 1
+Group with both inputs and outputs:
+![Example 1](https://github.com/QuantumCoderQC/armory_wiki_images/blob/master/logic_nodes/_introduction/node_group_example_1.PNG)
+### Example 2
+Group with outputs only:
+![Example 2](https://github.com/QuantumCoderQC/armory_wiki_images/blob/master/logic_nodes/_introduction/node_group_example_2.PNG)
+### Example 3
+Group inputs only:
+![Example 3](https://github.com/QuantumCoderQC/armory_wiki_images/blob/master/logic_nodes/_introduction/node_group_example_3.PNG)
