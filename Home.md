@@ -20,3 +20,8 @@ Group with outputs only:
 ### Example 3
 Group inputs only:
 ![Example 3](https://github.com/QuantumCoderQC/armory_wiki_images/blob/master/logic_nodes/_introduction/node_group_example_3.PNG)
+
+## Special Cases
+- Function nodes will not work when used inside a `node group`. However, it will work if used outside of the `node groups` itself.
+- Variable nodes are fully supported in a `node group`.
+- Live patching does not work for nodes inside a `node group`. Any node outside a `node group` supports live patching.
